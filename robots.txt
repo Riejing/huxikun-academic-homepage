@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://riejing.github.io/huxikun-academic-homepage/sitemap.xml

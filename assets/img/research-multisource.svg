@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Multi-source target perception across SAR, optical, and infrared sensors</title>
+  <desc id="desc">Placeholder illustration: overlapping SAR, optical, and infrared scene tiles with target markers, connected to a fused detection card.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a2824"/>
+      <stop offset=".55" stop-color="#0f3a32"/>
+      <stop offset="1" stop-color="#15483e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#6fc7ad" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#6fc7ad" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hot" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff3d6" stop-opacity=".98"/>
+      <stop offset=".35" stop-color="#e8b45f" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#c97455" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="panelClip">
+      <rect x="64" y="200" width="720" height="500" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="1010" cy="150" r="360" fill="url(#glow)"/>
+
+  <g stroke="#d9efe7" stroke-opacity=".055" stroke-width="1">
+    <path d="M0 100h1200M0 180h1200M0 260h1200M0 340h1200M0 420h1200M0 500h1200M0 580h1200M0 660h1200M0 740h1200"/>
+    <path d="M100 0v800M200 0v800M300 0v800M400 0v800M500 0v800M600 0v800M700 0v800M800 0v800M900 0v800M1000 0v800M1100 0v800"/>
+  </g>
+
+  <text x="64" y="66" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="3.4" fill="#9bd3c0">MULTI-SOURCE TARGET PERCEPTION</text>
+  <text x="64" y="120" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#f4f8f5">Seeing small targets across sensors</text>
+  <text x="64" y="158" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#b7d3c9">SAR · Optical · Infrared · Cross-modal fusion</text>
+
+  <g fill="none" stroke="#9bd3c0" stroke-linecap="round">
+    <path d="M760 112 C 910 46, 1110 150, 1152 352" stroke-width="2" stroke-dasharray="3 10" opacity=".5"/>
+    <path d="M800 78 C 980 40, 1150 140, 1188 300" stroke-width="1.5" stroke-dasharray="2 12" opacity=".28"/>
+  </g>
+
+  <!-- scene panel -->
+  <rect x="64" y="200" width="720" height="500" rx="24" fill="#0a221f" stroke="#ffffff" stroke-opacity=".14" stroke-width="1.5"/>
+
+  <g clip-path="url(#panelClip)">
+    <rect x="64" y="200" width="720" height="500" fill="#0a221f"/>
+
+    <!-- connector lines -->
+    <g fill="none" stroke="#9bd3c0" stroke-width="2" stroke-dasharray="5 7" opacity=".55">
+      <path d="M340 318 C 410 304, 480 300, 556 310"/>
+      <path d="M428 392 C 478 372, 514 356, 556 350"/>
+      <path d="M514 474 C 534 444, 542 410, 558 392"/>
+    </g>
+
+    <!-- SAR tile -->
+    <g>
+      <rect x="92" y="234" width="246" height="198" rx="18" fill="#123b3a" stroke="#9bd3c0" stroke-opacity=".4" stroke-width="1.5"/>
+      <text x="110" y="262" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="2.4" fill="#9bd3c0">SAR</text>
+      <text x="110" y="280" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#7fa39a">backscatter · all-day</text>
+      <g fill="none" stroke="#6fc7ad" stroke-opacity=".18" stroke-width="1.5">
+        <path d="M92 314 C 140 296, 186 318, 232 300 S 300 288, 338 306"/>
+        <path d="M92 348 C 150 328, 196 352, 250 334 S 310 322, 338 340"/>
+        <path d="M92 384 C 146 364, 206 388, 258 370 S 314 358, 338 376"/>
+      </g>
+      <g fill="#9bd3c0" opacity=".35">
+        <circle cx="128" cy="300" r="2"/><circle cx="154" cy="286" r="1.5"/><circle cx="206" cy="296" r="2"/><circle cx="286" cy="300" r="1.6"/>
+        <circle cx="118" cy="358" r="1.6"/><circle cx="170" cy="342" r="2"/><circle cx="242" cy="360" r="1.5"/><circle cx="300" cy="338" r="2"/>
+        <circle cx="140" cy="396" r="2"/><circle cx="190" cy="408" r="1.5"/><circle cx="266" cy="400" r="1.8"/><circle cx="312" cy="396" r="1.5"/>
+      </g>
+      <!-- targets -->
+      <circle cx="148" cy="328" r="12" fill="url(#hot)"/>
+      <circle cx="148" cy="328" r="3.5" fill="#f4f8f5"/>
+      <circle cx="270" cy="300" r="9" fill="url(#hot)"/>
+      <circle cx="270" cy="300" r="2.8" fill="#f4f8f5"/>
+      <circle cx="222" cy="386" r="8" fill="url(#hot)" opacity=".85"/>
+      <circle cx="222" cy="386" r="2.4" fill="#f4f8f5"/>
+      <rect x="128" y="308" width="40" height="40" rx="4" fill="none" stroke="#e8b45f" stroke-width="2.5"/>
+      <text x="128" y="301" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#e8b45f">T1</text>
+    </g>
+
+    <!-- Optical tile -->
+    <g>
+      <rect x="180" y="316" width="246" height="198" rx="18" fill="#e8deca" stroke="#f4f8f5" stroke-opacity=".45" stroke-width="1.5"/>
+      <text x="198" y="344" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="2.4" fill="#0e5a4a">OPTICAL</text>
+      <text x="198" y="362" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#6a746e">RGB composite · texture</text>
+      <g opacity=".95">
+        <rect x="198" y="378" width="54" height="42" rx="6" fill="#2f7f6c"/>
+        <rect x="260" y="386" width="40" height="34" rx="6" fill="#d7a95f"/>
+        <rect x="308" y="376" width="60" height="46" rx="6" fill="#3b8f7a"/>
+        <rect x="376" y="384" width="34" height="38" rx="6" fill="#2d6f7c"/>
+        <path d="M190 438 C 238 426, 286 444, 336 430 S 392 420, 426 432 L426 504 L190 504 Z" fill="#cfd8c2"/>
+        <path d="M212 456 C 248 442, 282 462, 318 448 S 368 442, 402 454" fill="none" stroke="#fbfaf6" stroke-width="5" opacity=".55"/>
+        <rect x="196" y="466" width="42" height="30" rx="5" fill="#c97455"/>
+        <rect x="250" y="470" width="58" height="28" rx="5" fill="#2f7f6c"/>
+        <rect x="320" y="462" width="46" height="34" rx="5" fill="#d7a95f"/>
+        <rect x="378" y="470" width="34" height="28" rx="5" fill="#2d6f7c"/>
+      </g>
+      <!-- target markers -->
+      <circle cx="252" cy="408" r="8" fill="#18201d" opacity=".85"/>
+      <circle cx="252" cy="408" r="3" fill="#f4f8f5"/>
+      <circle cx="358" cy="394" r="7" fill="#18201d" opacity=".85"/>
+      <circle cx="358" cy="394" r="2.6" fill="#f4f8f5"/>
+      <circle cx="318" cy="472" r="7" fill="#18201d" opacity=".85"/>
+      <circle cx="318" cy="472" r="2.6" fill="#f4f8f5"/>
+      <rect x="232" y="388" width="40" height="40" rx="4" fill="none" stroke="#0e5a4a" stroke-width="2.5"/>
+      <text x="232" y="381" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0e5a4a">T1</text>
+    </g>
+
+    <!-- Infrared tile -->
+    <g>
+      <rect x="268" y="398" width="246" height="198" rx="18" fill="#1b1a2e" stroke="#e0b36a" stroke-opacity=".4" stroke-width="1.5"/>
+      <text x="286" y="426" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="2.4" fill="#e0b36a">INFRARED</text>
+      <text x="286" y="444" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#b9a8c9">thermal radiance · low SNR</text>
+      <g fill="none" stroke="#b9a8c9" stroke-opacity=".16" stroke-width="1.5">
+        <path d="M268 486 C 320 468, 372 490, 420 472 S 482 464, 514 480"/>
+        <path d="M268 548 C 326 528, 380 552, 432 534 S 490 526, 514 542"/>
+      </g>
+      <circle cx="328" cy="494" r="24" fill="url(#hot)"/>
+      <circle cx="328" cy="494" r="3.5" fill="#fff6e2"/>
+      <circle cx="430" cy="470" r="19" fill="url(#hot)"/>
+      <circle cx="430" cy="470" r="3" fill="#fff6e2"/>
+      <circle cx="396" cy="548" r="16" fill="url(#hot)" opacity=".85"/>
+      <circle cx="396" cy="548" r="2.8" fill="#fff6e2"/>
+      <rect x="308" y="474" width="40" height="40" rx="4" fill="none" stroke="#f4f8f5" stroke-width="2.5"/>
+      <text x="308" y="467" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#f4f8f5">T1</text>
+    </g>
+
+    <!-- fused detection card -->
+    <g>
+      <rect x="558" y="248" width="198" height="182" rx="20" fill="#ffffff" fill-opacity=".075" stroke="#ffffff" stroke-opacity=".18" stroke-width="1.5"/>
+      <text x="578" y="276" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" letter-spacing="2.2" fill="#9bd3c0">FUSED DETECTION</text>
+      <text x="578" y="306" font-family="Georgia, 'Times New Roman', serif" font-size="25" fill="#f4f8f5">Target T1</text>
+      <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#cfe4dc">
+        <text x="578" y="332">SAR</text>
+        <rect x="616" y="322" width="96" height="8" rx="4" fill="#ffffff" fill-opacity=".12"/>
+        <rect x="616" y="322" width="90" height="8" rx="4" fill="#9bd3c0"/>
+        <text x="722" y="332" font-weight="700" fill="#f4f8f5">0.94</text>
+        <text x="578" y="356">Optical</text>
+        <rect x="616" y="346" width="96" height="8" rx="4" fill="#ffffff" fill-opacity=".12"/>
+        <rect x="616" y="346" width="87" height="8" rx="4" fill="#d7a95f"/>
+        <text x="722" y="356" font-weight="700" fill="#f4f8f5">0.91</text>
+        <text x="578" y="380">Infrared</text>
+        <rect x="616" y="370" width="96" height="8" rx="4" fill="#ffffff" fill-opacity=".12"/>
+        <rect x="616" y="370" width="84" height="8" rx="4" fill="#c97455"/>
+        <text x="722" y="380" font-weight="700" fill="#f4f8f5">0.88</text>
+      </g>
+      <path d="M576 408 C 582 400, 590 400, 596 408 L 602 402 L 614 412 L 602 416 L 596 412" fill="none" stroke="#8fe0c5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="622" y="412" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="600" fill="#d8ebe4">verified · 0.97</text>
+    </g>
+
+    <!-- tag -->
+    <rect x="88" y="650" width="244" height="36" rx="18" fill="#0a221f" fill-opacity=".82" stroke="#ffffff" stroke-opacity=".14"/>
+    <circle cx="108" cy="668" r="5" fill="#e8b45f"/>
+    <text x="122" y="674" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="600" letter-spacing="1.1" fill="#d8ebe4">SCENE · 3 TARGETS · 3 SENSORS</text>
+  </g>
+
+  <!-- satellite -->
+  <g transform="translate(966 262) rotate(-22)">
+    <rect x="-138" y="-24" width="88" height="48" rx="9" fill="#2a7263" stroke="#9bd3c0" stroke-width="2"/>
+    <rect x="50" y="-24" width="88" height="48" rx="9" fill="#2a7263" stroke="#9bd3c0" stroke-width="2"/>
+    <g stroke="#9bd3c0" stroke-width="1.5" opacity=".5">
+      <path d="M-114 -24v48M-90 -24v48M74 -24v48M98 -24v48"/>
+      <path d="M-138 0h88M50 0h88"/>
+    </g>
+    <rect x="-36" y="-34" width="72" height="68" rx="14" fill="#f0e6cf" stroke="#ffffff" stroke-opacity=".5" stroke-width="2"/>
+    <circle cx="0" cy="0" r="15" fill="#d7a95f"/>
+    <circle cx="0" cy="0" r="6" fill="#0f3a32"/>
+    <path d="M0 34 V 82" stroke="#f0e6cf" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M-22 42 C -10 54, 10 54, 22 42" fill="none" stroke="#9bd3c0" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="0" cy="86" r="7" fill="#9bd3c0"/>
+  </g>
+
+  <!-- legend card -->
+  <rect x="852" y="418" width="286" height="222" rx="20" fill="#ffffff" fill-opacity=".065" stroke="#ffffff" stroke-opacity=".14" stroke-width="1.5"/>
+  <text x="878" y="454" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="2.6" fill="#9bd3c0">SENSING LAYERS</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="17.5" fill="#e7f1ec">
+    <rect x="878" y="474" width="18" height="18" rx="5" fill="#2f8f7a"/>
+    <text x="910" y="489">SAR · all-day structure</text>
+    <rect x="878" y="508" width="18" height="18" rx="5" fill="#eadfc8"/>
+    <text x="910" y="523">Optical · fine texture</text>
+    <rect x="878" y="542" width="18" height="18" rx="5" fill="#e0b36a"/>
+    <text x="910" y="557">Infrared · thermal contrast</text>
+    <rect x="878" y="576" width="18" height="18" rx="5" fill="#9bd3c0"/>
+    <text x="910" y="591">Fused · complementary evidence</text>
+  </g>
+  <text x="878" y="622" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#9db9af">Small dim targets · 4–16 px · low SNR</text>
+
+  <g fill="#9bd3c0" opacity=".55">
+    <circle cx="82" cy="754" r="4"/>
+    <circle cx="98" cy="754" r="4" opacity=".6"/>
+    <circle cx="114" cy="754" r="4" opacity=".3"/>
+  </g>
+  <text x="1138" y="758" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" letter-spacing="2.2" fill="#cfe4dc" opacity=".55">FIG. 01 · PLACEHOLDER ILLUSTRATION</text>
+</svg>

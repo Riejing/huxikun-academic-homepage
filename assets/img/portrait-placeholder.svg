@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Sample portrait placeholder</title>
+  <desc id="desc">An abstract editorial portrait illustration in deep teal, sage, and warm sand tones.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f1ede2"/>
+      <stop offset=".55" stop-color="#e4e9df"/>
+      <stop offset="1" stop-color="#cfdfd6"/>
+    </linearGradient>
+    <linearGradient id="jacket" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#195145"/>
+      <stop offset="1" stop-color="#0a2d26"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eac8aa"/>
+      <stop offset="1" stop-color="#d2a27e"/>
+    </linearGradient>
+    <radialGradient id="sun" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#e3b96d" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#e3b96d" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#0e5a4a" opacity=".13"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="632" cy="214" r="300" fill="url(#sun)"/>
+  <circle cx="632" cy="214" r="168" fill="none" stroke="#0e5a4a" stroke-opacity=".16" stroke-width="2"/>
+  <circle cx="632" cy="214" r="118" fill="none" stroke="#0e5a4a" stroke-opacity=".12" stroke-width="2"/>
+
+  <!-- topographic lines -->
+  <g fill="none" stroke="#0e5a4a" stroke-opacity=".15" stroke-width="2">
+    <path d="M-40 250 C 90 180, 190 300, 330 238 S 540 160, 660 250"/>
+    <path d="M-40 296 C 100 224, 200 342, 350 278 S 560 204, 690 300"/>
+    <path d="M-40 342 C 110 270, 215 382, 370 320 S 580 250, 720 350"/>
+    <path d="M-40 820 C 120 750, 250 840, 400 790 S 640 730, 840 800"/>
+  </g>
+  <rect width="800" height="1000" fill="url(#dots)" opacity=".55"/>
+
+  <!-- distant hills -->
+  <path d="M0 760 C 170 680, 330 764, 500 722 S 720 650, 800 700 L800 1000 L0 1000Z" fill="#b7cfc2" opacity=".55"/>
+  <path d="M0 834 C 200 762, 360 852, 560 802 S 740 762, 800 792 L800 1000 L0 1000Z" fill="#8fb4a2" opacity=".45"/>
+
+  <!-- decorative ring + cross -->
+  <g fill="none" stroke="#0e5a4a" stroke-opacity=".32" stroke-width="2.5">
+    <circle cx="126" cy="168" r="40"/>
+    <path d="M126 144v48M102 168h48"/>
+  </g>
+  <g fill="#d7a95f">
+    <circle cx="706" cy="404" r="7"/>
+    <circle cx="84" cy="640" r="5"/>
+  </g>
+
+  <!-- shoulders and jacket -->
+  <path d="M128 1000 C 140 836, 230 728, 400 706 C 570 728, 660 836, 672 1000 Z" fill="url(#jacket)"/>
+  <path d="M300 742 C 318 840, 354 902, 400 1000" fill="none" stroke="#2c6b5c" stroke-width="4" opacity=".55"/>
+  <path d="M500 742 C 482 840, 446 902, 400 1000" fill="none" stroke="#2c6b5c" stroke-width="4" opacity=".55"/>
+  <!-- shirt -->
+  <path d="M334 716 L400 806 L466 716 L436 688 L400 730 L364 688 Z" fill="#f4f1e8"/>
+  <path d="M400 806 L400 1000" stroke="#d8d4c8" stroke-width="3"/>
+
+  <!-- neck -->
+  <path d="M346 606 L346 716 C 366 760, 434 760, 454 716 L454 606 Z" fill="#d2a27e"/>
+  <path d="M348 650 C 370 684, 430 684, 452 650 L452 606 L348 606 Z" fill="#bd8b68" opacity=".45"/>
+
+  <!-- ears -->
+  <ellipse cx="282" cy="512" rx="19" ry="31" fill="#d2a27e"/>
+  <ellipse cx="518" cy="512" rx="19" ry="31" fill="#d2a27e"/>
+
+  <!-- head -->
+  <ellipse cx="400" cy="498" rx="118" ry="150" fill="url(#skin)"/>
+
+  <!-- hair -->
+  <path d="M279 506 C 262 376, 334 306, 414 310 C 512 314, 554 402, 520 512 C 508 448, 480 412, 434 394 C 384 430, 326 448, 298 524 Z" fill="#1e2c27"/>
+  <path d="M302 452 C 322 390, 372 356, 432 350" fill="none" stroke="#355048" stroke-width="7" stroke-linecap="round" opacity=".65"/>
+  <path d="M300 470 C 330 432, 376 410, 422 398" fill="none" stroke="#355048" stroke-width="5" stroke-linecap="round" opacity=".45"/>
+
+  <!-- glasses -->
+  <g fill="none" stroke="#1e2c27" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".9">
+    <rect x="322" y="482" width="64" height="47" rx="17"/>
+    <rect x="414" y="482" width="64" height="47" rx="17"/>
+    <path d="M386 504 C 394 496, 406 496, 414 504"/>
+    <path d="M322 500 L296 494"/>
+    <path d="M478 500 L504 494"/>
+  </g>
+  <!-- subtle brow / nose / mouth -->
+  <path d="M334 466 C 350 458, 368 458, 382 464" fill="none" stroke="#1e2c27" stroke-width="5" stroke-linecap="round" opacity=".5"/>
+  <path d="M418 464 C 432 458, 450 458, 466 466" fill="none" stroke="#1e2c27" stroke-width="5" stroke-linecap="round" opacity=".5"/>
+  <path d="M402 528 C 398 544, 394 554, 400 560 C 405 564, 412 562, 416 558" fill="none" stroke="#b07a5c" stroke-width="4" stroke-linecap="round" opacity=".75"/>
+  <path d="M378 590 C 392 600, 410 600, 424 590" fill="none" stroke="#9a5f4a" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+
+  <!-- lapel pin -->
+  <circle cx="560" cy="858" r="11" fill="#d7a95f"/>
+  <circle cx="560" cy="858" r="18" fill="none" stroke="#d7a95f" stroke-opacity=".45" stroke-width="2"/>
+
+  <!-- editorial labels -->
+  <text x="42" y="58" font-family="Georgia, 'Times New Roman', serif" font-size="16" letter-spacing="3.4" fill="#0e5a4a" opacity=".6">PORTRAIT · PLACEHOLDER</text>
+  <text x="758" y="954" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2.2" fill="#f4f1e8" opacity=".62">800 × 1000</text>
+</svg>

@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">From model to edge: lightweight deployment and evaluation</title>
+  <desc id="desc">Placeholder illustration: a compression and deployment pipeline, a latency–accuracy trade-off chart, and an edge computing board with performance metrics.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2429"/>
+      <stop offset=".55" stop-color="#103436"/>
+      <stop offset="1" stop-color="#164647"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#6fc7ad" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#6fc7ad" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="1010" cy="120" r="340" fill="url(#glow)"/>
+
+  <g stroke="#d9efe7" stroke-opacity=".05" stroke-width="1">
+    <path d="M0 120h1200M0 220h1200M0 320h1200M0 420h1200M0 520h1200M0 620h1200M0 720h1200"/>
+    <path d="M120 0v800M240 0v800M360 0v800M480 0v800M600 0v800M720 0v800M840 0v800M960 0v800M1080 0v800"/>
+  </g>
+
+  <text x="64" y="66" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="3.4" fill="#9bd3c0">FROM MODEL TO EDGE</text>
+  <text x="64" y="120" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#f4f8f5">Deploying ATR where it is needed</text>
+  <text x="64" y="158" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#b7d3c9">Pruning · Distillation · Hardware-aware search · Open-world evaluation</text>
+
+  <!-- left panel: pipeline + trade-off chart -->
+  <rect x="64" y="200" width="650" height="500" rx="24" fill="#0a2024" stroke="#ffffff" stroke-opacity=".13" stroke-width="1.5"/>
+
+  <!-- pipeline -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="92" y="232" width="126" height="96" rx="16" fill="#ffffff" fill-opacity=".055" stroke="#ffffff" stroke-opacity=".15" stroke-width="1.5"/>
+    <text x="108" y="258" font-size="12.5" font-weight="700" letter-spacing="1.8" fill="#9db9af">BASELINE</text>
+    <text x="108" y="296" font-family="Georgia, 'Times New Roman', serif" font-size="29" fill="#f4f8f5">92 MB</text>
+    <text x="108" y="316" font-size="13" fill="#9db9af">FP32 model</text>
+
+    <rect x="248" y="232" width="126" height="96" rx="16" fill="#9bd3c0" fill-opacity=".11" stroke="#9bd3c0" stroke-opacity=".35" stroke-width="1.5"/>
+    <text x="264" y="258" font-size="12.5" font-weight="700" letter-spacing="1.8" fill="#9bd3c0">PRUNED</text>
+    <text x="264" y="296" font-family="Georgia, 'Times New Roman', serif" font-size="29" fill="#f4f8f5">11 MB</text>
+    <text x="264" y="316" font-size="13" fill="#b7d3c9">−88% parameters</text>
+
+    <rect x="404" y="232" width="126" height="96" rx="16" fill="#d7a95f" fill-opacity=".14" stroke="#d7a95f" stroke-opacity=".4" stroke-width="1.5"/>
+    <text x="420" y="258" font-size="12.5" font-weight="700" letter-spacing="1.8" fill="#e0b36a">EDGE</text>
+    <text x="420" y="296" font-family="Georgia, 'Times New Roman', serif" font-size="29" fill="#f4f8f5">18 ms</text>
+    <text x="420" y="316" font-size="13" fill="#e5c386">real-time inference</text>
+
+    <rect x="560" y="232" width="126" height="96" rx="16" fill="#ffffff" fill-opacity=".055" stroke="#ffffff" stroke-opacity=".15" stroke-width="1.5"/>
+    <text x="576" y="258" font-size="12.5" font-weight="700" letter-spacing="1.8" fill="#9db9af">EVALUATED</text>
+    <text x="576" y="296" font-family="Georgia, 'Times New Roman', serif" font-size="29" fill="#f4f8f5">6 suites</text>
+    <text x="576" y="316" font-size="13" fill="#9db9af">accuracy + robustness</text>
+  </g>
+  <g fill="none" stroke="#9bd3c0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity=".75">
+    <path d="M224 280 H 240 M 234 274 L 240 280 L 234 286"/>
+    <path d="M380 280 H 396 M 390 274 L 396 280 L 390 286"/>
+    <path d="M536 280 H 552 M 546 274 L 552 280 L 546 286"/>
+  </g>
+
+  <!-- chart -->
+  <text x="92" y="386" font-family="Georgia, 'Times New Roman', serif" font-size="25" fill="#f4f8f5">Latency–accuracy trade-off</text>
+  <text x="92" y="408" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#9db9af">Bubble size ≈ model size · illustrative values</text>
+
+  <g stroke="#ffffff" stroke-opacity=".08" stroke-width="1.5">
+    <path d="M120 438 H 660"/>
+    <path d="M120 480 H 660"/>
+    <path d="M120 522 H 660"/>
+    <path d="M120 564 H 660"/>
+    <path d="M120 606 H 660"/>
+    <path d="M120 438 V 606"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#7fa39a">
+    <text x="120" y="628" text-anchor="middle">10</text>
+    <text x="228" y="628" text-anchor="middle">20</text>
+    <text x="336" y="628" text-anchor="middle">30</text>
+    <text x="444" y="628" text-anchor="middle">40</text>
+    <text x="552" y="628" text-anchor="middle">50</text>
+    <text x="660" y="628" text-anchor="middle">60 ms</text>
+    <text x="88" y="456">96%</text>
+    <text x="88" y="520">90%</text>
+    <text x="88" y="584">84%</text>
+  </g>
+  <text x="660" y="646" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#7fa39a">LATENCY →</text>
+
+  <!-- curve -->
+  <path d="M174 548 C 210 530, 240 512, 266 502 C 320 486, 345 480, 361 478 C 420 466, 440 458, 460 456 C 520 450, 560 448, 604 446"
+        fill="none" stroke="#9bd3c0" stroke-width="2" stroke-dasharray="5 7" opacity=".45"/>
+
+  <!-- points -->
+  <circle cx="604" cy="446" r="16" fill="#e0b36a"/>
+  <circle cx="604" cy="446" r="6" fill="#0a2024"/>
+  <text x="604" y="420" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" fill="#e0b36a">A · baseline 96.2% / 64 ms</text>
+
+  <circle cx="460" cy="456" r="13" fill="#b9d6cf" opacity=".8"/>
+  <circle cx="460" cy="456" r="4.5" fill="#0a2024"/>
+  <text x="460" y="440" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="600" fill="#cfe4dc">E</text>
+
+  <circle cx="361" cy="478" r="10" fill="#d7a95f"/>
+  <circle cx="361" cy="478" r="3.5" fill="#0a2024"/>
+  <text x="372" y="500" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="600" fill="#e5c386">B</text>
+
+  <circle cx="266" cy="502" r="21" fill="none" stroke="#8fe0c5" stroke-width="2" opacity=".55"/>
+  <circle cx="266" cy="502" r="12" fill="#8fe0c5"/>
+  <circle cx="266" cy="502" r="4" fill="#0a2024"/>
+  <text x="280" y="536" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#8fe0c5">C · selected 91.4% / 18 ms</text>
+
+  <circle cx="174" cy="548" r="7" fill="#4b8fa3"/>
+  <circle cx="174" cy="548" r="2.5" fill="#0a2024"/>
+  <text x="186" y="572" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="600" fill="#9cc9d6">D</text>
+
+  <!-- selected pill -->
+  <rect x="92" y="660" width="354" height="28" rx="14" fill="#8fe0c5" fill-opacity=".12" stroke="#8fe0c5" stroke-opacity=".35"/>
+  <circle cx="110" cy="674" r="4.5" fill="#8fe0c5"/>
+  <text x="124" y="679" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" fill="#d8ebe4">Selected: 18 ms · 91.4% accuracy · 4.8 W</text>
+
+  <!-- right panel: edge platform -->
+  <rect x="746" y="200" width="390" height="500" rx="24" fill="#ffffff" fill-opacity=".055" stroke="#ffffff" stroke-opacity=".14" stroke-width="1.5"/>
+  <text x="774" y="238" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" letter-spacing="2.4" fill="#9bd3c0">EDGE PLATFORM</text>
+  <text x="774" y="270" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#f4f8f5">On-board target recognition</text>
+  <text x="1108" y="294" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#9db9af">ATR-EDGE · 11 MB · 4.8 W</text>
+
+  <!-- board -->
+  <g>
+    <rect x="790" y="306" width="302" height="194" rx="18" fill="#0f3a35" stroke="#9bd3c0" stroke-opacity=".35" stroke-width="1.5"/>
+    <!-- traces -->
+    <g fill="none" stroke="#9bd3c0" stroke-opacity=".45" stroke-width="2" stroke-linecap="round">
+      <path d="M812 366 H 900 M 812 388 H 900 M 812 410 H 900"/>
+      <path d="M982 366 H 1070 M 982 388 H 1070 M 982 410 H 1070"/>
+      <path d="M900 342 V 366 M 982 410 V 440 M 940 438 V 462"/>
+    </g>
+    <g fill="#9bd3c0" opacity=".7">
+      <circle cx="812" cy="366" r="3.5"/><circle cx="812" cy="388" r="3.5"/><circle cx="812" cy="410" r="3.5"/>
+      <circle cx="1070" cy="366" r="3.5"/><circle cx="1070" cy="388" r="3.5"/><circle cx="1070" cy="410" r="3.5"/>
+    </g>
+    <!-- components -->
+    <rect x="818" y="326" width="34" height="20" rx="5" fill="#2a7263" stroke="#9bd3c0" stroke-opacity=".4"/>
+    <rect x="1032" y="326" width="38" height="24" rx="5" fill="#2a7263" stroke="#9bd3c0" stroke-opacity=".4"/>
+    <rect x="818" y="442" width="44" height="22" rx="5" fill="#1b4a42" stroke="#9bd3c0" stroke-opacity=".3"/>
+    <rect x="1028" y="438" width="42" height="26" rx="5" fill="#1b4a42" stroke="#9bd3c0" stroke-opacity=".3"/>
+    <circle cx="1052" cy="478" r="5" fill="#8fe0c5"/>
+    <circle cx="1034" cy="478" r="5" fill="#e0b36a"/>
+
+    <!-- chip -->
+    <rect x="898" y="352" width="86" height="86" rx="13" fill="#1f5a4c" stroke="#9bd3c0" stroke-width="2"/>
+    <rect x="914" y="368" width="54" height="54" rx="9" fill="#0e2f2a" stroke="#9bd3c0" stroke-opacity=".45" stroke-width="1.5"/>
+    <g stroke="#9bd3c0" stroke-width="2" stroke-linecap="round" opacity=".75">
+      <path d="M912 368 H 898 M 924 368 H 898 M 936 368 H 898 M 948 368 H 898"/>
+      <path d="M912 422 H 898 M 924 422 H 898 M 936 422 H 898 M 948 422 H 898"/>
+      <path d="M914 382 V 352 M 914 396 V 352 M 914 408 V 352"/>
+      <path d="M968 382 V 352 M 968 396 V 352 M 968 408 V 352"/>
+    </g>
+    <text x="941" y="402" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="#f4f8f5">ATR</text>
+    <text x="941" y="417" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#9bd3c0">EDGE</text>
+  </g>
+
+  <!-- metrics -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="774" y="524" width="104" height="86" rx="14" fill="#ffffff" fill-opacity=".055" stroke="#ffffff" stroke-opacity=".12"/>
+    <text x="790" y="548" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#9bd3c0">LATENCY</text>
+    <text x="790" y="590" font-family="Georgia, 'Times New Roman', serif" font-size="27" fill="#f4f8f5">18 ms</text>
+
+    <rect x="889" y="524" width="104" height="86" rx="14" fill="#ffffff" fill-opacity=".055" stroke="#ffffff" stroke-opacity=".12"/>
+    <text x="905" y="548" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#9bd3c0">POWER</text>
+    <text x="905" y="590" font-family="Georgia, 'Times New Roman', serif" font-size="27" fill="#f4f8f5">4.8 W</text>
+
+    <rect x="1004" y="524" width="104" height="86" rx="14" fill="#ffffff" fill-opacity=".055" stroke="#ffffff" stroke-opacity=".12"/>
+    <text x="1020" y="548" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#9bd3c0">ACCURACY</text>
+    <text x="1020" y="590" font-family="Georgia, 'Times New Roman', serif" font-size="27" fill="#f4f8f5">91.4%</text>
+  </g>
+
+  <!-- checks -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#cfe4dc">
+    <circle cx="782" cy="640" r="8" fill="#8fe0c5" fill-opacity=".16" stroke="#8fe0c5" stroke-opacity=".6"/>
+    <path d="M778 640 L 781 643 L 786 637" fill="none" stroke="#8fe0c5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="800" y="645">Robustness under noise &amp; occlusion</text>
+
+    <circle cx="782" cy="661" r="8" fill="#8fe0c5" fill-opacity=".16" stroke="#8fe0c5" stroke-opacity=".6"/>
+    <path d="M778 661 L 781 664 L 786 658" fill="none" stroke="#8fe0c5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="800" y="666">Calibration &amp; failure detection</text>
+
+    <circle cx="782" cy="682" r="8" fill="#8fe0c5" fill-opacity=".16" stroke="#8fe0c5" stroke-opacity=".6"/>
+    <path d="M778 682 L 781 685 L 786 679" fill="none" stroke="#8fe0c5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="800" y="687">Repeatable on-device benchmarking</text>
+  </g>
+
+  <g fill="#8fe0c5" opacity=".55">
+    <circle cx="82" cy="754" r="4"/>
+    <circle cx="98" cy="754" r="4" opacity=".6"/>
+    <circle cx="114" cy="754" r="4" opacity=".3"/>
+  </g>
+  <text x="1138" y="758" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" letter-spacing="2.2" fill="#cfe4dc" opacity=".55">FIG. 03 · PLACEHOLDER ILLUSTRATION</text>
+</svg>
